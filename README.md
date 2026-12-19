@@ -1,5 +1,5 @@
 ### Overview
-This repository contains the analysis script for the two experiments described in our manuscript *"Mind wandering impedes statistical learning during serial but not parallel visual search"*. 
+This repository contains the analysis script for the two experiments described in our manuscript *"Mind wandering and statistical learning: a wandering mind learns less during visual search"*. 
 Experimental tasks were implemented in **Python**, and data analyses were conducted in **R**.
 
 * **Experiment code:** Python 3.8
