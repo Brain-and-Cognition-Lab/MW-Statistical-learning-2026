@@ -10,8 +10,6 @@ The datasets for this project is available on **OSF** at: [https://osf.io/awsyd/
 * **Experiment 1:** `/Exp1` folder
 * **Experiment 2:** `/Exp2` folder
 
-> **Note:** Download the datasets and place them in the working directory before running the scripts.
-
 ---
 
 ### Analysis scripts
@@ -22,7 +20,8 @@ Each script:
 2. Computes **learning indices** (trial-level and block-level).
 3. Runs **mixed-effects models** (linear and nonlinear).
 4. Generates **figures and summary tables**.
-
+5. 
+> **Note:** Download the datasets and place them in the working directory before running the scripts.
 ---
 
 ### How to run
